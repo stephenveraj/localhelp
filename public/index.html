@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LocalHelp — Neighborhood estimates</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="/" class="brand">LocalHelp</a>
+    <nav>
+      <a href="/post.html">Post a job</a>
+      <a href="/login.html" id="nav-login">Log in</a>
+      <a href="/signup.html" id="nav-signup">Sign up</a>
+      <a href="#" id="nav-logout" hidden>Log out</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>See what neighbors are paying.</h1>
+      <p>Post a job, get transparent estimates from local contractors. Personal info stays private until you pick someone.</p>
+    </section>
+
+    <section class="filters">
+      <label>ZIP <input id="f-zip" maxlength="5" pattern="\d{5}" placeholder="e.g. 30075" /></label>
+      <label>Trade
+        <select id="f-trade">
+          <option value="">All</option>
+          <option>plumbing</option><option>electrical</option><option>hvac</option>
+          <option>roofing</option><option>painting</option><option>landscaping</option>
+          <option>cleaning</option><option>handyman</option><option>flooring</option>
+          <option>appliance</option><option>pest</option><option>other</option>
+        </select>
+      </label>
+      <button id="f-apply">Apply</button>
+    </section>
+
+    <section id="jobs" class="jobs"></section>
+  </main>
+
+  <script src="/js/app.js"></script>
+  <script src="/js/index.js"></script>
+</body>
+</html>

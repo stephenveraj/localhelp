@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sign up — LocalHelp</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="topbar"><a href="/" class="brand">LocalHelp</a></header>
+  <main class="container narrow">
+    <h1>Create your account</h1>
+    <form id="signup-form" class="card">
+      <label>Account type
+        <select name="role" id="role">
+          <option value="neighbor">Neighbor (post jobs)</option>
+          <option value="contractor">Contractor (give estimates)</option>
+        </select>
+      </label>
+      <label>Email <input name="email" type="email" required /></label>
+      <label>Password (10+ chars) <input name="password" type="password" minlength="10" required /></label>
+      <label>Public handle <input name="handle" pattern="[a-zA-Z0-9_-]{3,24}" required />
+        <small>Shown publicly. Don't use your real name.</small>
+      </label>
+      <label>Full name (private) <input name="full_name" required /></label>
+      <label>Phone (private, optional) <input name="phone" /></label>
+      <label>Neighborhood <input name="neighborhood" required /></label>
+      <label>ZIP <input name="zip" pattern="\d{5}" required /></label>
+      <label id="business-row" hidden>Business name <input name="business_name" /></label>
+      <p class="legal">
+        By signing up you agree to community rules: no scams, no off-platform payments before a job is awarded,
+        and contractors must verify identity before submitting estimates.
+      </p>
+      <button type="submit">Create account</button>
+      <div class="error" id="err"></div>
+    </form>
+  </main>
+  <script src="/js/app.js"></script>
+  <script src="/js/signup.js"></script>
+</body>
+</html>
